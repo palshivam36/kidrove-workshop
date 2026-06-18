@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+::selection {
+  background-color: #00c9a7;
+  color: #12142b;
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto;
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Visible keyboard focus ring everywhere, instead of relying on browser default */
+:focus-visible {
+  outline: 2px solid #00c9a7;
+  outline-offset: 2px;
+}
+
+/* Faint dot-grid used behind the hero to evoke a circuit board without
+   shipping an image asset. */
+.bg-circuit-grid {
+  background-image: radial-gradient(circle, rgba(250, 249, 246, 0.14) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
