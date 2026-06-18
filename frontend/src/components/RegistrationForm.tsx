@@ -2,7 +2,7 @@ import { useState } from 'react'
 import type { FormErrors, RegistrationFormData, SubmitStatus } from '../types'
 import { workshop } from '../data/workshop'
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:5000'
+const API_URL = "https://kidrove-workshop-1wh5.onrender.com";
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const PHONE_PATTERN = /^[6-9]\d{9}$/
